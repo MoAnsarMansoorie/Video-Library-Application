@@ -149,3 +149,6 @@ tblvideos:
 		express		:middleware library to create API
 		mongodb		:database driver to connect with mongodb in backend.
 		cors			:Cross Origin Resources Sharing, it is required to Manage various http request.
+
+
+    <!-- txt2 -->
